@@ -1,5 +1,5 @@
 // use an integer for version numbers
-version = 1
+version = 2
 
 cloudstream {
     description = "Arabic and foreign movies from Drama Cafe, with all of its servers"
